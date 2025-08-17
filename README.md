@@ -1,3 +1,4 @@
 # What is this project?
 This is a web app to showcase python projects.
-### Web developments
+
+the streamlit library was used to creat the app
